@@ -1,5 +1,7 @@
 # Digital banks and deposit-funded lenders: public benchmarks vs Bank X
 
+> A learning project, built in October–November 2026 with Claude Code. Simplified; not professional advice.
+
 A source-backed benchmark of seven European digital banks and deposit-funded lenders, compared with year 5 of the [Bank X model](https://github.com/udrism-lang/bank-model). Bank X is a planned deposit-funded digital consumer lender.
 
 The figures come from each bank's audited annual report for 2025 (Monzo: year to March 2026). A few values come from other sources, and the data file says so: Inbank's ROE figures (Q4 2025 interim report), TF Bank's customer count (results presentation) and N26's customer count (press release).
